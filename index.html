@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="山河志精选中国 10 大热门旅行目的地，提供路线、预算、交通、住宿与实用提示。" />
+    <meta name="theme-color" content="#102f2b" />
+    <title>山河志 · 中国旅行攻略</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="山河志首页">
+          <span class="brand-mark" aria-hidden="true">山</span>
+          <span>
+            <strong>山河志</strong>
+            <small>TRAVEL CHINA</small>
+          </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span><span class="sr-only">打开导航</span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="主导航">
+          <a href="#destinations">探索目的地</a>
+          <a href="#inspiration">旅行灵感</a>
+          <a href="#about">关于本站</a>
+        </nav>
+        <button class="favorite-pill" id="favorite-filter" type="button" aria-pressed="false">
+          <span aria-hidden="true">♡</span> 我的收藏 <b id="favorite-count">0</b>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="hero-media" role="img" aria-label="长城、峰林、雪山与湖泊交织的中国山河风景"></div>
+        <div class="hero-shade"></div>
+        <div class="container hero-content">
+          <p class="eyebrow light">从一页攻略，走进万里山河</p>
+          <h1>中国很大，<br />下一站从这里开始。</h1>
+          <p class="hero-lead">10 个代表性目的地，路线、预算与避坑建议一次讲清。少做无效攻略，多留时间在路上。</p>
+          <form class="hero-search" id="hero-search" role="search">
+            <label class="sr-only" for="search-input">搜索目的地、城市或旅行主题</label>
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="search-input" type="search" placeholder="搜索目的地、城市或旅行主题" autocomplete="off" />
+            <button type="submit">开始探索</button>
+          </form>
+          <div class="hero-meta" aria-label="网站内容统计">
+            <div><strong>10</strong><span>精选目的地</span></div>
+            <i></i>
+            <div><strong>30+</strong><span>路线与体验</span></div>
+            <i></i>
+            <div><strong>6</strong><span>实用攻略维度</span></div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#destinations"><span>向下探索</span><i></i></a>
+      </section>
+
+      <section class="destinations section" id="destinations">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">EXPLORE CHINA</p>
+              <h2>寻找你的下一站</h2>
+            </div>
+            <p>从历史宫城到雪山海子，按偏好筛选，也可以跟着直觉出发。</p>
+          </div>
+
+          <div class="filter-panel" aria-label="目的地筛选">
+            <div class="filter-group">
+              <span>旅行主题</span>
+              <div class="filter-chips" id="category-filters"></div>
+            </div>
+            <div class="filter-group season-filter">
+              <label for="season-select">推荐季节</label>
+              <select id="season-select">
+                <option value="all">全年皆可</option>
+                <option value="春">春日出发</option>
+                <option value="夏">夏日出发</option>
+                <option value="秋">秋日出发</option>
+                <option value="冬">冬日出发</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="result-bar">
+            <p id="result-summary" aria-live="polite">正在加载目的地...</p>
+            <button class="text-button" id="clear-filters" type="button">清空筛选</button>
+          </div>
+          <div class="destination-grid" id="destination-grid"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <span>未找到匹配的目的地</span>
+            <h3>换个关键词，再看看山河</h3>
+            <button class="button primary" type="button" id="empty-clear">查看全部目的地</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="inspiration section" id="inspiration">
+        <div class="container inspiration-grid">
+          <div class="inspiration-copy">
+            <p class="eyebrow light">PLAN WITH CONFIDENCE</p>
+            <h2>好旅行不是塞满行程，<br />而是知道什么值得。</h2>
+            <p>我们把复杂信息整理为能执行的选择。每份攻略都从路线、交通、住宿、预算、饮食和风险六个维度展开。</p>
+            <a class="button light-button" href="#destinations">挑选目的地 <span aria-hidden="true">→</span></a>
+          </div>
+          <ol class="planning-steps">
+            <li><span>01</span><div><h3>先选体验</h3><p>山水、历史、城市还是高原，先确认这次旅行真正想获得什么。</p></div></li>
+            <li><span>02</span><div><h3>再定节奏</h3><p>根据建议天数与体力等级留出余量，不让赶路吃掉风景。</p></div></li>
+            <li><span>03</span><div><h3>最后核验</h3><p>出发前再次确认官方预约、天气、交通和临时开放信息。</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">ABOUT SHANHEZHI</p>
+            <h2>攻略有边界，探索没有。</h2>
+          </div>
+          <div class="about-copy">
+            <p>山河志是一份帮助你快速做决定的旅行起点，而不是替你规定标准答案。目的地会因季节、天气和个人节奏呈现完全不同的样子。</p>
+            <p class="notice"><strong>出发提醒</strong> 门票、开放时间、预约方式与交通可能调整，请在出发前以景区和当地主管部门最新公告为准。</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <a class="brand footer-brand" href="#top"><span class="brand-mark">山</span><span><strong>山河志</strong><small>TRAVEL CHINA</small></span></a>
+        <p>愿每一次出发，都有从容的方向。</p>
+        <p>© <span id="year"></span> 山河志</p>
+      </div>
+    </footer>
+
+    <noscript><div class="noscript">请启用 JavaScript 以使用目的地筛选和详情内容。</div></noscript>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+
